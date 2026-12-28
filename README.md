@@ -36,6 +36,10 @@ I am a B.Eng. Software Engineering undergraduate at Sichuan University, with int
 
 | Project | What it demonstrates |
 | :--- | :--- |
+| [VisionEdge](https://github.com/fariarahman7890/VisionEdge-Real-Time-Perception) | RGB marker localization, ONNX export and noise sensitivity |
+| [NetSense AI](https://github.com/fariarahman7890/NetSense-AI-Network-Analytics) | Latency prediction, spectral features and simulated network incidents |
+| [VectorCore](https://github.com/fariarahman7890/VectorCore-High-Performance-Computing) | Parallel C++20 cosine search, heap selection and latency measurement |
+| [LoadLab](https://github.com/fariarahman7890/MLOps-End-to-End-ML-Platform) | Model versioning, release gates, rollback and FastAPI drift monitoring |
 | [QueryPilot](https://github.com/fariarahman7890/QueryPilot-Text-to-SQL) | Natural language analytics, FastAPI, guarded SQL and synthetic data |
 | [LakeFlow](https://github.com/fariarahman7890/LakeFlow-BigData-Pipeline) | Batch ETL, data quality, reconciliation and an optional PySpark backend |
 | [IndexLab](https://github.com/fariarahman7890/IndexLab-SQL-Performance) | Database indexes, query plans and reproducible performance measurement |
@@ -65,4 +69,3 @@ These independent portfolio implementations were created with AI assistance to d
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/subrina-rahman-faria) · [Research preprint](https://doi.org/10.21203/rs.3.rs-9903457/v1) · [Explore repositories](https://github.com/fariarahman7890?tab=repositories)
-
