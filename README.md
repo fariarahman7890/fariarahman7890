@@ -8,21 +8,36 @@
   <a href="https://github.com/fariarahman7890?tab=repositories">All repositories</a>
 </p>
 
-## About me
+## Subrina Rahman Faria
 
-I am a B.Eng. Software Engineering undergraduate at Sichuan University, with interests in applied AI, deep learning, intelligent sensing and data-intensive software systems. My academic and internship experiences span research experiments, data analytics, API integration, database systems and software development.
+I study Software Engineering at Sichuan University (B.Eng., expected June 2027). I’m interested in how machine learning systems behave when sensor readings disappear, economic data arrive late or high-dimensional distances become unreliable.
 
-- **Education:** Sichuan University, expected graduation 2027
-- **Research interests:** intelligent perception, signal and information processing, machine learning, high-dimensional data mining, and reliable data engineering
-- **Academic development:** Belt and Road Initiative Scholarship; Tsinghua University Global Programme on Innovation & Entrepreneurship (2025)
-- **Looking for:** master's research opportunities, software engineering internships, and applied AI/data engineering roles
+I’m exploring master’s research opportunities in intelligent sensing and applied AI, alongside software and data engineering roles.
+
+## Selected work
+
+| Project | What to look at |
+|---|---|
+| [TrafficGuard](https://github.com/fariarahman7890/TrafficGuard) | Team project. My focus was the 1D CNN, outage experiments and the trade-off between forecast accuracy and inference time. |
+| [DigitalEconomyLab](https://github.com/fariarahman7890/DigitalEconomyLab-AI-Analytics/blob/main/paper/STUDY.md) | Exploratory study of 1,803 forecasts across 204 economies and territories. Adding socioeconomic indicators lowered MAE by 1.2% against history-only boosting. |
+| [QueryPilot](https://github.com/fariarahman7890/QueryPilot-Text-to-SQL) | React, TypeScript, PostgreSQL and FastAPI. A fixed SQL catalog limits available queries. CI checks login and analytics through the frontend proxy. |
+| [NetSense AI](https://github.com/fariarahman7890/NetSense-AI-Network-Analytics#indoor-positioning) | Wireless positioning under simulated signal loss. The benchmark reports both error and how often a receiver can return an estimate. |
+| [VectorCore](https://github.com/fariarahman7890/VectorCore-High-Performance-Computing) | Parallel cosine search in C++20 with correctness checks and a benchmark over 50,000 vectors. |
+| [Yelp analytics](https://github.com/fariarahman7890/Yelp-Data-Analysis) | Internship group project. The contribution guide connects my Zeppelin notebook to PySpark analyses and Census data integration. |
+
+## Engineering experience
+
+- **Chengdu Zehui Media** · Software & System Engineer, June–September 2026. Tested API integrations, optimized SQL queries and automated internal reporting in Python.
+- **Chengdu Suncaper Data** · Data Analyst Intern, March–May 2026. Worked with Spark, Hive and HDFS and co-developed a conversational analytics application.
+- **Chengdu Anxin Zhichuang Medical Technology** · Software & Sales Engineer Intern. Helped translate overseas customer requirements into technical discussions across teams.
+
+Belt and Road Initiative Scholarship recipient. Completed the AI-Driven Global Digital Economy programme at Tsinghua University in May 2025.
 
 ## Research and academic projects
 
 | Project | Focus |
 | :--- | :--- |
 | [Concentration in High Dimensions](https://github.com/fariarahman7890/Concentration-in-High-Dimensions) | Co-authored research preprint; empirical scaling laws, norm concentration and spectral analysis. [Contribution note](https://github.com/fariarahman7890/Concentration-in-High-Dimensions/blob/main/PORTFOLIO.md) |
-| [TrafficGuard](https://github.com/fariarahman7890/TrafficGuard) | Group deep learning research: missingness-aware traffic forecasting; my focus was 1D-CNN, outage robustness and computational efficiency. |
 | [Who Pays for Privacy?](https://github.com/fariarahman7890/who-pays-for-privacy) | Differentially private learning, class-wise utility disparities and class-aware mitigation. |
 | [BasketLens](https://github.com/fariarahman7890/BasketLens) | Rebuilt web data mining portfolio extension: Apriori, FP-Growth, explainable recommendations and reproducible evaluation. |
 
@@ -32,27 +47,26 @@ I am a B.Eng. Software Engineering undergraduate at Sichuan University, with int
 
 [Read the preprint (DOI: 10.21203/rs.3.rs-9903457/v1)](https://doi.org/10.21203/rs.3.rs-9903457/v1).
 
-## Software engineering and data portfolio
+## Independent engineering projects
 
 | Project | What it demonstrates |
 | :--- | :--- |
 | [VisionEdge](https://github.com/fariarahman7890/VisionEdge-Real-Time-Perception) | RGB marker localization, ONNX export and noise sensitivity |
-| [NetSense AI](https://github.com/fariarahman7890/NetSense-AI-Network-Analytics) | Latency prediction, spectral features and simulated network incidents |
+| [NetSense AI](https://github.com/fariarahman7890/NetSense-AI-Network-Analytics) | Latency prediction, spectral features and wireless positioning under simulated signal loss |
 | [VectorCore](https://github.com/fariarahman7890/VectorCore-High-Performance-Computing) | Parallel C++20 cosine search, heap selection and latency measurement |
 | [LoadLab](https://github.com/fariarahman7890/MLOps-End-to-End-ML-Platform) | Model versioning, release gates, rollback and FastAPI drift monitoring |
 | [QueryPilot](https://github.com/fariarahman7890/QueryPilot-Text-to-SQL) | Natural language analytics, FastAPI, guarded SQL and synthetic data |
-| [LakeFlow](https://github.com/fariarahman7890/LakeFlow-BigData-Pipeline) | Batch ETL, data quality, reconciliation and an optional PySpark backend |
+| [LakeFlow](https://github.com/fariarahman7890/LakeFlow-BigData-Pipeline) | Batch ETL, PySpark, Hive staging and Python–SQL reconciliation |
 | [IndexLab](https://github.com/fariarahman7890/IndexLab-SQL-Performance) | Database indexes, query plans and reproducible performance measurement |
 | [TradeBridge](https://github.com/fariarahman7890/TradeBridge-Integration-Simulator) | Mock REST integration, signed webhooks, idempotency and FIX-style message validation |
 | [AuditFlow](https://github.com/fariarahman7890/AuditFlow-Compliance-Reporting) | Data validation, automated reporting and integrity checks |
 | [MedTechBridge](https://github.com/fariarahman7890/MedTechBridge-Client-Operations) | Business support workflows, requirements matching and customer operations |
-| [DigitalEconomyLab](https://github.com/fariarahman7890/DigitalEconomyLab-AI-Analytics) | Synthetic panel forecasting, time-aware validation and scenario analysis |
+| [DigitalEconomyLab](https://github.com/fariarahman7890/DigitalEconomyLab-AI-Analytics) | World Bank broadband forecasting, transfer tests and reproducible ablations. A separate dashboard uses synthetic data. |
 
 These independent portfolio implementations were created with AI assistance to demonstrate transferable skills. They are not original employer software, employer datasets, or original university programme deliverables; repository documentation describes the scope, testing and limitations.
 
-## Additional projects
+## Game development
 
-- [Yelp Data Analysis](https://github.com/fariarahman7890/Yelp-Data-Analysis) · [Shared group repository](https://github.com/fariarahman7890/scui-BigData10-YelpAnalysis) — big-data analysis and PySpark/Hadoop.
 - [Orbit Rescue: The Last Signal](https://github.com/fariarahman7890/Orbit-Rescue-The-Last-Signal) — Python game development.
 
 ## Technical skills
@@ -69,3 +83,4 @@ These independent portfolio implementations were created with AI assistance to d
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/subrina-rahman-faria) · [Research preprint](https://doi.org/10.21203/rs.3.rs-9903457/v1) · [Explore repositories](https://github.com/fariarahman7890?tab=repositories)
+
