@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Subrina Rahman Faria — Software Engineering and Applied AI</title>
+  <desc id="desc">Navy research portfolio banner with teal network diagrams and a minimal typographic layout.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#102338"/><stop offset="1" stop-color="#152e49"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 H 0 V 34" fill="none" stroke="#e2f5ff" stroke-width="1" opacity=".075"/>
+    </pattern>
+    <linearGradient id="line"><stop offset="0" stop-color="#64d9d0"/><stop offset="1" stop-color="#83a9ff"/></linearGradient>
+  </defs>
+  <rect width="1200" height="330" rx="18" fill="url(#bg)"/>
+  <rect x="656" y="0" width="544" height="330" rx="18" fill="url(#grid)"/>
+  <g opacity=".54" fill="none" stroke="#80b7d1" stroke-width="1.4">
+    <path d="M765 102 859 61 962 115 1071 68 1141 161 1065 249 965 211 862 270 765 202Z"/>
+    <path d="M765 102 965 211 859 61 862 270 962 115 1141 161 965 211 1071 68 1065 249 962 115 765 202 862 270"/>
+    <path d="M859 61 1065 249 M765 202 1071 68 M862 270 1141 161"/>
+  </g>
+  <g fill="#102338" stroke="#72ddd0" stroke-width="2.5">
+    <circle cx="765" cy="102" r="7"/><circle cx="859" cy="61" r="8"/><circle cx="962" cy="115" r="11"/>
+    <circle cx="1071" cy="68" r="7"/><circle cx="1141" cy="161" r="8"/><circle cx="1065" cy="249" r="8"/>
+    <circle cx="965" cy="211" r="9"/><circle cx="862" cy="270" r="7"/><circle cx="765" cy="202" r="6"/>
+  </g>
+  <g fill="#99bef9"><circle cx="962" cy="115" r="4"/><circle cx="965" cy="211" r="3.5"/></g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="55" y="48" width="48" height="4" rx="2" fill="url(#line)"/>
+    <text x="55" y="88" fill="#78d9d0" font-size="16" font-weight="bold" letter-spacing="3">RESEARCH &amp; ENGINEERING PORTFOLIO</text>
+    <text x="55" y="144" fill="#f4f8ff" font-size="44" font-weight="bold" letter-spacing="-1">Subrina Rahman Faria</text>
+    <text x="55" y="183" fill="#c5d9ec" font-size="23">Software Engineering  ·  Applied AI  ·  Data Engineering</text>
+    <path d="M55 221 H 660" stroke="#8faec0" opacity=".45"/>
+    <text x="55" y="253" fill="#f3f8ff" font-size="18" font-weight="bold">Sichuan University</text>
+    <text x="55" y="282" fill="#b8cadd" font-size="17">B.Eng. candidate  ·  Reproducible research  ·  Intelligent systems</text>
+  </g>
+</svg>
